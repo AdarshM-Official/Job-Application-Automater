@@ -1,0 +1,132 @@
+{
+  "profile": {
+    "name": "ADARSH M",
+    "email": "adarshm.off@gmail.com",
+    "phone": "+91 8129265614",
+    "location": "Trivandrum, Kerala",
+    "linkedin": "linkedin.com/in/adarshmofficial/",
+    "github": "github.com/AdarshM-Official",
+    "summary": "Entry-level Python and Web Developer with proven ability to work efficiently in team settings and communicate technical concepts clearly. Brings a disciplined approach to coding, problem-solving, and collaboration. Eager to contribute to group projects while continuously improving technical and interpersonal skills."
+  },
+
+  "education": [
+    {
+      "degree": "Master of Computer Applications (MCA)",
+      "institution": "University of Kerala",
+      "duration": "2024 - 2026",
+      "status": "Expected",
+      "coursework": [
+        "Data Structures & Algorithms",
+        "Database Management",
+        "Web Architecture"
+      ]
+    },
+    {
+      "degree": "Bachelor of Computer Science",
+      "institution": "Kerala University",
+      "duration": "2021 - 2024"
+    }
+  ],
+
+  "technical_skills": {
+    "languages": [
+      "Python",
+      "JavaScript",
+      "HTML5",
+      "CSS3"
+    ],
+    "frameworks": [
+      "Django",
+      "Flask",
+      "Bootstrap",
+      "Machine Learning (Scikit-Learn, Pandas)"
+    ],
+    "databases": [
+      "SQL",
+      "MongoDB",
+      "SQLite"
+    ],
+    "tools_and_version_control": [
+      "Git",
+      "GitHub",
+      "Postman API",
+      "VS Code",
+      "Jupyter Notebook",
+      "Streamlit"
+    ],
+    "other_skills": [
+      "RESTful APIs",
+      "Responsive Web Design",
+      "SDLC"
+    ]
+  },
+
+  "experience": [
+    {
+      "role": "Intern",
+      "company": "AI & Machine Learning",
+      "organization": "Srishti Innovative",
+      "year": "2025",
+      "projects": [
+        {
+          "name": "Breast Cancer Detection System",
+          "description": "Developed a diagnostic model using Machine Learning."
+        },
+        {
+          "description": "Implemented data preprocessing and cleaning pipelines, improving model accuracy by 98% through effective feature engineering."
+        }
+      ]
+    }
+  ],
+
+  "projects": [
+    {
+      "name": "Farmie - Farming Assistance Web Service",
+      "technologies": [
+        "PHP",
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "PostgreSQL"
+      ],
+      "features": [
+        "Developed a full-stack agriculture management system using PHP and PostgreSQL to streamline farm operations.",
+        "Implemented an Admin Panel to manage records and monitor user activities, improving data accessibility for administrators."
+      ]
+    },
+    {
+      "name": "LearnLoop - Career Assistance Website",
+      "technologies": [
+        "Python",
+        "Django",
+        "SQLite",
+        "HTML",
+        "CSS3",
+        "Bootstrap",
+        "Machine Learning"
+      ],
+      "features": [
+        "Built a career-finding platform using Django and Machine Learning to provide personalized career paths.",
+        "Designed a dynamic questionnaire system that analyzes user input to deliver tailored skill development suggestions."
+      ]
+    }
+  ],
+
+  "certifications": [
+    {
+      "name": "Software Development in Python",
+      "organization": "TCS Sector Skills Council NASSCOM",
+      "year": "2024"
+    },
+    {
+      "name": "Data Analyst Bootcamp Certificate",
+      "organization": "Udemy",
+      "year": "2025"
+    },
+    {
+      "name": "Data Science Using Python",
+      "organization": "Infosys Springboard",
+      "year": "2026"
+    }
+  ]
+}
